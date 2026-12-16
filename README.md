@@ -9,18 +9,10 @@ _Aggiornato il 16/12/2026 da strumenti/profilo.mjs della Pulsantiera._
 
 ```mermaid
 flowchart LR
-  programmi_s["📍 Programmi<br/>███░░░░░░░ 33%<br/>1 fatti · 2 aperti"] --> programmi_a["🧭 2 tappe aperte"]
-  class programmi_s siamo
-  class programmi_a andiamo
-  kit_s["📍 Kit e strumenti<br/>█░░░░░░░░░ 13%<br/>1 fatti · 7 aperti"] --> kit_a["🧭 7 tappe aperte"]
-  class kit_s siamo
-  class kit_a andiamo
-  societa_s["📍 Società<br/>░░░░░░░░░░ 0%<br/>0 fatti · 4 aperti"] --> societa_a["🧭 4 tappe aperte"]
-  class societa_s siamo
-  class societa_a andiamo
-  mwc27_s["📍 MWC27<br/>██░░░░░░░░ 20%<br/>1 fatti · 4 aperti"] --> mwc27_a["🧭 4 tappe aperte"]
-  class mwc27_s siamo
-  class mwc27_a andiamo
+  programmiS["Dove siamo: Programmi<br/>33 per cento fatto<br/>1 fatti, 2 aperti"]:::siamo --> programmiA["Dove andiamo<br/>2 tappe aperte"]:::andiamo
+  kitS["Dove siamo: Kit e strumenti<br/>13 per cento fatto<br/>1 fatti, 7 aperti"]:::siamo --> kitA["Dove andiamo<br/>7 tappe aperte"]:::andiamo
+  societaS["Dove siamo: Società<br/>0 per cento fatto<br/>0 fatti, 4 aperti"]:::siamo --> societaA["Dove andiamo<br/>4 tappe aperte"]:::andiamo
+  mwc27S["Dove siamo: MWC27<br/>20 per cento fatto<br/>1 fatti, 4 aperti"]:::siamo --> mwc27A["Dove andiamo<br/>4 tappe aperte"]:::andiamo
   classDef siamo fill:#12301f,stroke:#3ccf8e,color:#eef2f8
   classDef andiamo fill:#16243a,stroke:#5aa9ff,color:#eef2f8
   classDef pausa fill:#232c3d,stroke:#56627a,color:#9aa7bd
@@ -29,7 +21,8 @@ flowchart LR
 ## I programmi
 
 ```mermaid
-pie showData title Punti medi dei programmi (su 100)
+pie showData
+  title Punti medi dei programmi, su 100
   "fatto" : 32.7
   "da fare" : 67.3
 ```
