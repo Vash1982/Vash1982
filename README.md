@@ -3,7 +3,7 @@
 Juri (tecnico), Ric (vendita, società, decisioni) e Stefano (prove e operazioni). Si lavora a pulsanti con la
 [Pulsantiera](https://pulsantiera.netlify.app); Claude prepara le risposte. Qui solo numeri: i lavori restano privati.
 
-_Aggiornato il 16/12/2026 da strumenti/profilo.mjs della Pulsantiera._
+_Aggiornato il 17/12/2026 da strumenti/profilo.mjs della Pulsantiera._
 
 ## Dove siamo → dove andiamo
 
@@ -12,7 +12,7 @@ flowchart LR
   programmi_s["📍 Programmi<br/>███░░░░░░░ 33%<br/>1 fatti · 2 aperti"] --> programmi_a["🧭 2 tappe aperte"]
   class programmi_s siamo
   class programmi_a andiamo
-  kit_s["📍 Kit e strumenti<br/>█░░░░░░░░░ 13%<br/>1 fatti · 7 aperti"] --> kit_a["🧭 7 tappe aperte"]
+  kit_s["📍 Kit e strumenti<br/>█░░░░░░░░░ 10%<br/>1 fatti · 9 aperti"] --> kit_a["🧭 9 tappe aperte"]
   class kit_s siamo
   class kit_a andiamo
   societa_s["📍 Società<br/>░░░░░░░░░░ 0%<br/>0 fatti · 4 aperti"] --> societa_a["🧭 4 tappe aperte"]
@@ -31,11 +31,11 @@ flowchart LR
 ```mermaid
 pie showData
   title Punti medi dei programmi (su 100)
-  "fatto" : 32.7
-  "da fare" : 67.3
+  "fatto" : 34
+  "da fare" : 66
 ```
 
-55 programmi seguiti · media 32.7 su 100 (prima 31.7) · classifica del kit del 16/12/2026.
+55 programmi seguiti · media 34 su 100 (prima 32.7) · classifica del kit del 17/12/2026.
 
 ## Come si legge
 
