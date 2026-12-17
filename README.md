@@ -1,11 +1,8 @@
-# Vash1982 · la squadra
+# Dove siamo → dove andiamo
 
-Juri (tecnico), Ric (vendita, società, decisioni) e Stefano (prove e operazioni). Si lavora a pulsanti con la
-[Pulsantiera](https://pulsantiera.netlify.app); Claude prepara le risposte. Qui solo numeri: i lavori restano privati.
+_Aggiornato il 17/12/2026._
 
-_Aggiornato il 17/12/2026 da strumenti/profilo.mjs della Pulsantiera._
-
-## Dove siamo → dove andiamo
+## Temi
 
 ```mermaid
 flowchart LR
@@ -15,12 +12,6 @@ flowchart LR
   kit_s["📍 Kit e strumenti<br/>█░░░░░░░░░ 10%<br/>1 fatti · 9 aperti"] --> kit_a["🧭 9 tappe aperte"]
   class kit_s siamo
   class kit_a andiamo
-  societa_s["📍 Società<br/>░░░░░░░░░░ 0%<br/>0 fatti · 4 aperti"] --> societa_a["🧭 4 tappe aperte"]
-  class societa_s siamo
-  class societa_a andiamo
-  mwc27_s["📍 MWC27<br/>██░░░░░░░░ 20%<br/>1 fatti · 4 aperti"] --> mwc27_a["🧭 4 tappe aperte"]
-  class mwc27_s siamo
-  class mwc27_a andiamo
   classDef siamo fill:#12301f,stroke:#3ccf8e,color:#eef2f8
   classDef andiamo fill:#16243a,stroke:#5aa9ff,color:#eef2f8
   classDef pausa fill:#232c3d,stroke:#56627a,color:#9aa7bd
@@ -36,9 +27,3 @@ pie showData
 ```
 
 55 programmi seguiti · media 34 su 100 (prima 32.7) · classifica del kit del 17/12/2026.
-
-## Come si legge
-
-- **Verde, dove siamo**: la parte fatta di ogni tema (lavori chiusi su tutti).
-- **Blu, dove andiamo**: le tappe aperte e la prossima scadenza.
-- **Grigio**: un tema in pausa. Resta in vista, non avvisa e non conta.
