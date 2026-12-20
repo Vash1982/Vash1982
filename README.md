@@ -1,6 +1,6 @@
 # Dove siamo → dove andiamo
 
-_Aggiornato il 18/12/2026._
+_Aggiornato il 20/12/2026._
 
 ## Temi
 
@@ -22,8 +22,8 @@ flowchart LR
 ```mermaid
 pie showData
   title Punti medi dei programmi (su 100)
-  "fatto" : 33.6
-  "da fare" : 66.4
+  "fatto" : 33.4
+  "da fare" : 66.6
 ```
 
-55 programmi seguiti · media 33.6 su 100 (prima 34) · classifica del kit del 18/12/2026.
+57 programmi seguiti · media 33.4 su 100 (prima 33.4) · classifica del kit del 19/12/2026.
