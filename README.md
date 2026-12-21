@@ -1,6 +1,6 @@
 # Dove siamo → dove andiamo
 
-_Aggiornato il 20/12/2026._
+_Aggiornato il 21/12/2026._
 
 ## Temi
 
@@ -9,7 +9,7 @@ flowchart LR
   programmi_s["📍 Programmi<br/>███░░░░░░░ 33%<br/>1 fatti · 2 aperti"] --> programmi_a["🧭 2 tappe aperte"]
   class programmi_s siamo
   class programmi_a andiamo
-  kit_s["📍 Kit e strumenti<br/>█░░░░░░░░░ 10%<br/>1 fatti · 9 aperti"] --> kit_a["🧭 9 tappe aperte"]
+  kit_s["📍 Kit e strumenti<br/>█░░░░░░░░░ 9%<br/>1 fatti · 10 aperti"] --> kit_a["🧭 10 tappe aperte"]
   class kit_s siamo
   class kit_a andiamo
   classDef siamo fill:#12301f,stroke:#3ccf8e,color:#eef2f8
@@ -22,8 +22,8 @@ flowchart LR
 ```mermaid
 pie showData
   title Punti medi dei programmi (su 100)
-  "fatto" : 33.6
-  "da fare" : 66.4
+  "fatto" : 33.4
+  "da fare" : 66.6
 ```
 
-57 programmi seguiti · media 33.6 su 100 (prima 33.6) · classifica del kit del 19/12/2026.
+57 programmi seguiti · media 33.4 su 100 (prima 33.6) · classifica del kit del 21/12/2026.
